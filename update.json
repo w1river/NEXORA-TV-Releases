@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "channel": "stable",
+  "tag_name": "v140",
+  "draft": false,
+  "prerelease": false,
+  "name": "NEXORA V140 - Independent Update Discovery",
+  "body": "## Independent Update Discovery\n- Official Stable metadata through update.json.\n- Legacy GitHub API bootstrap only until the manifest is available.\n\n## Smart Update Freshness\n- Fresh server confirmation before download and installation.\n- Reject older metadata and changed same-version APK payloads.\n- Keep the existing APK signature, package, SHA-256 and installation checks.\n\n## What's New\n- Cleaner headings and bullet formatting in Software Update.\n- Metadata source shown in Settings.\n\n## Stability\n- No changes to playback, catalogues, profiles, preferences, Smart Identity or history.\n",
+  "assets": [
+    {
+      "name": "NEXORA_V140_OFFICIAL.apk",
+      "size": 16598493,
+      "digest": "sha256:81183d1fa32f4ff8bb2b676cfd8c380e91ff8825dde3c5748b14ba8f1dda9d25",
+      "browser_download_url": "https://github.com/w1river/NEXORA-TV-Releases/releases/download/v140/NEXORA_V140_OFFICIAL.apk",
+      "state": "uploaded"
+    }
+  ]
+}

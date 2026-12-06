@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "tag_name": "v140",
+  "tag_name": "v141",
   "draft": false,
   "prerelease": false,
-  "name": "NEXORA V140 - Independent Update Discovery",
-  "body": "## Independent Update Discovery\n- Official Stable metadata through update.json.\n- Legacy GitHub API bootstrap only until the manifest is available.\n\n## Smart Update Freshness\n- Fresh server confirmation before download and installation.\n- Reject older metadata and changed same-version APK payloads.\n- Keep the existing APK signature, package, SHA-256 and installation checks.\n\n## What's New\n- Cleaner headings and bullet formatting in Software Update.\n- Metadata source shown in Settings.\n\n## Stability\n- No changes to playback, catalogues, profiles, preferences, Smart Identity or history.\n",
+  "name": "NEXORA V141 - Smart OTA Installation Recovery",
+  "body": "## Smart OTA Installation Recovery\n- Intelligent detection and recovery of installation permissions.\n- Automatic permission recognition when returning to NEXORA.\n- Improved recovery of pending software installations.\n- Retains verified APK files when installation is cancelled.\n- Reuses downloaded APK files without unnecessary downloads.\n- Installation recovery without restarting the device.\n\n## Security & Integrity\n- Official NEXORA release signature.\n- SHA-256 APK integrity verification.\n- Independent update.json metadata verification.\n\n## Stability & Quality Assurance\n- Preserves profiles, credentials, history, Watchlist, Continue Watching, favorites and Smart Identity.\n- OTA recovery validated in an isolated Android 11 laboratory.\n- Physical TCL Android TV functional audit: 18/18 passed.\n- GOLD MASTER V141 verified.\n",
   "assets": [
     {
-      "name": "NEXORA_V140_OFFICIAL.apk",
-      "size": 16598493,
-      "digest": "sha256:81183d1fa32f4ff8bb2b676cfd8c380e91ff8825dde3c5748b14ba8f1dda9d25",
-      "browser_download_url": "https://github.com/w1river/NEXORA-TV-Releases/releases/download/v140/NEXORA_V140_OFFICIAL.apk",
+      "name": "NEXORA_V141_OFFICIAL.apk",
+      "size": 16614877,
+      "digest": "sha256:ba64a1e78316a8ba038b4b55640e8fda9d106970a3c31915d4f525cd35d8be09",
+      "browser_download_url": "https://github.com/w1river/NEXORA-TV-Releases/releases/download/v141/NEXORA_V141_OFFICIAL.apk",
       "state": "uploaded"
     }
   ]

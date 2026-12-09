@@ -1,18 +1,18 @@
 {
-  "schema": 1,
-  "channel": "stable",
-  "tag_name": "v141",
-  "draft": false,
-  "prerelease": false,
-  "name": "NEXORA V141 - Smart OTA Installation Recovery",
-  "body": "## Smart OTA Installation Recovery\n- Intelligent detection and recovery of installation permissions.\n- Automatic permission recognition when returning to NEXORA.\n- Improved recovery of pending software installations.\n- Retains verified APK files when installation is cancelled.\n- Reuses downloaded APK files without unnecessary downloads.\n- Installation recovery without restarting the device.\n\n## Security & Integrity\n- Official NEXORA release signature.\n- SHA-256 APK integrity verification.\n- Independent update.json metadata verification.\n\n## Stability & Quality Assurance\n- Preserves profiles, credentials, history, Watchlist, Continue Watching, favorites and Smart Identity.\n- OTA recovery validated in an isolated Android 11 laboratory.\n- Physical TCL Android TV functional audit: 18/18 passed.\n- GOLD MASTER V141 verified.\n",
-  "assets": [
-    {
-      "name": "NEXORA_V141_OFFICIAL.apk",
-      "size": 16614877,
-      "digest": "sha256:ba64a1e78316a8ba038b4b55640e8fda9d106970a3c31915d4f525cd35d8be09",
-      "browser_download_url": "https://github.com/w1river/NEXORA-TV-Releases/releases/download/v141/NEXORA_V141_OFFICIAL.apk",
-      "state": "uploaded"
-    }
-  ]
+    "schema":  1,
+    "channel":  "stable",
+    "tag_name":  "v143",
+    "draft":  false,
+    "prerelease":  false,
+    "name":  "NEXORA V143 - Intelligent Navigation \u0026 Cinematic Layout Control",
+    "body":  "## Smart Stream Recovery\r\n\r\n- Intelligent recovery of interrupted Live TV streams.\r\n- Improved Live TV Reload functionality.\r\n- Stream recovery without restarting NEXORA.\r\n\r\n## Cinematic Layout Control\r\n\r\n- Independent Cinematic Banner controls for Movies and Series.\r\n- Full-width poster galleries when Cinematic Banner is disabled.\r\n- Individual and persistent layout preferences for each user profile.\r\n\r\n## Intelligent Navigation Control\r\n\r\n- Seamless bidirectional row navigation across Home, Movies and Series.\r\n- Smart Back Navigation without redundant focus selections.\r\n- Quick Groups Access through a prolonged LEFT button press.\r\n- Intelligent section header visibility.\r\n- Automatic focus restoration when closing Groups.\r\n- Improved D-pad navigation across content categories.\r\n\r\n## Home Focus Stability\r\n\r\n- Intelligent focus protection during row transitions.\r\n- Rapid D-pad input protection.\r\n- Prevention of unintended navigation to main tabs.\r\n- Improved continuous horizontal navigation.\r\n- Enhanced focus consistency across Home sections.\r\n\r\n## Security \u0026 Integrity\r\n\r\n- Official NEXORA release signature.\r\n- SHA-256 APK integrity verification.\r\n- Independent update.json metadata verification.\r\n- Preservation of existing user data, profiles, credentials and preferences.\r\n- Certified Gold Master source and APK integrity.\r\n\r\n## Stability \u0026 Quality Assurance\r\n\r\n- Android 11 API 30 emulator validation.\r\n- Physical TCL Android TV 11 ARM32 certification.\r\n- Final physical device certification: 26/26 checks passed.\r\n- Gold Master source backup: 339/339 files verified.\r\n- Successful continuous stability and navigation stress testing.\r\n\r\n**NEXORA V143 — Official Stable Release**",
+    "assets":  [
+                   {
+                       "name":  "NEXORA_V143_OFFICIAL.apk",
+                       "size":  16647645,
+                       "digest":  "sha256:65b72176cbc128904b9b6b883cce05e71faeb7b7a5be9c29e09d634983d0e194",
+                       "browser_download_url":  "https://github.com/w1river/NEXORA-TV-Releases/releases/download/v143/NEXORA_V143_OFFICIAL.apk",
+                       "state":  "uploaded"
+                   }
+               ]
 }

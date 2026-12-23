@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "tag_name": "v144",
+  "tag_name": "v145",
   "draft": false,
   "prerelease": false,
-  "name": "NEXORA V144 - TMDB Smart QR Setup",
-  "body": "## TMDB Smart QR Setup\n- Configure TMDB directly from your smartphone using QR Code.\n- Easy API Key and Read Access Token copy and paste.\n- Credential validation before saving.\n- Existing credentials preserved if validation fails or setup is cancelled.\n- TMDB QR Setup integrated into first-time installation.\n- Manual TMDB configuration remains available.\n- TMDB remains optional.\n\n## Stability & Quality Assurance\n- Existing IPTV QR Setup preserved.\n- Profiles, credentials, history, Watchlist, Continue Watching, favorites and Smart Identity preserved.\n- Internal JVM tests: 36/36 passed.\n- Physical TCL TMDB QR certification: 11/11 passed.\n- First installation certification: 12/12 passed.\n- Official emulator certification: 12/12 passed after restart.\n- Official physical TCL certification: 15/15 passed.\n- GOLD MASTER V144 verified.\n\nOfficial Stable Release - V144",
+  "name": "NEXORA V145 - Cinematic Experience",
+  "body": "## What's New\n- Direct trailers play inside the title page when available.\n- Trailer cards open in the TV's YouTube app at full quality.\n- Skip Intro and Skip Credits, with no key required.\n- NEXORA now tells you when an update is ready.\n\n## Movies & Series\n- Browse by Genre and Streaming Services show recent titles first, then 2026 and older.\n- Streaming Services, sagas and Cast & Crew pages.\n- Better playback for older video files, with new audio and video options.\n- A short IPTV sample can appear when a title has no trailer. Turn it off in Settings > Appearance.\n\n## Your Data\n- Profiles, playlists, Continue Watching, My List and settings are kept.\n\n## Novedades\n- Tráileres directos dentro de la ficha cuando existen, y tarjeta de tráiler con la app de YouTube.\n- Saltar intro y créditos, sin necesidad de clave.\n- Género y Streaming Services muestran primero lo reciente y después de 2026 hacia abajo.\n- Aviso automático cuando haya una actualización.\n- Tus perfiles, listas, Continue Watching y My List se conservan.\n\nOfficial Stable Release - V145",
   "assets": [
     {
-      "name": "NEXORA_V144_OFFICIAL.apk",
-      "size": 16664029,
-      "digest": "sha256:f73985aa6099b8b37de868d55d1ca8c376831dffe41afdf0ce128490125009df",
-      "browser_download_url": "https://github.com/w1river/NEXORA-TV-Releases/releases/download/v144/NEXORA_V144_OFFICIAL.apk",
+      "name": "NEXORA_V145_OFFICIAL.apk",
+      "size": 18177189,
+      "digest": "sha256:4ebcb3669c369801929311a365fa76631e41e015ba37160bf7e9bca3942e5853",
+      "browser_download_url": "https://github.com/w1river/NEXORA-TV-Releases/releases/download/v145/NEXORA_V145_OFFICIAL.apk",
       "state": "uploaded"
     }
   ]

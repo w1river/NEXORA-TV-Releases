@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "tag_name": "v146",
+  "tag_name": "v147",
   "draft": false,
   "prerelease": false,
-  "name": "NEXORA V146 - Audio Decoder Update",
-  "body": "## What's New\n- New audio decoder: movies, series and channels with Dolby Digital (AC3) and Dolby Digital Plus (E-AC3) audio now play on devices that could not decode them.\n- Nothing changes on TVs that already play that audio.\n- A clear message appears when a title has audio the device cannot play.\n\n## Leaving NEXORA\n- Pressing Home or turning the TV off now closes NEXORA. Live TV and movies no longer keep playing in the background.\n- Movies and series keep their exact point in Continue Watching.\n- Coming back from a YouTube trailer returns to the same title.\n\n## Fixes\n- The New label on recently added series now stays for 7 days.\n- Audio Passthrough ON no longer leaves a movie loading forever on a TV that does not accept it.\n\n## Your Data\n- Profiles, playlists, Continue Watching, My List and settings are kept.\n\n## Novedades\n- Nuevo decodificador de audio: las películas, series y canales con Dolby Digital (AC3) y Dolby Digital Plus (E-AC3) ya se oyen en equipos que no podían con ese formato.\n- Home o apagar el televisor cierra NEXORA. No queda nada sonando.\n- La etiqueta New de las series dura 7 días.\n- Tus perfiles, listas, Continue Watching y My List se conservan.\n\nNEXORA uses FFmpeg libraries under the LGPL 2.1 or later. Their source is attached to this release. NEXORA is not certified or endorsed by Dolby Laboratories.\n\nOfficial Stable Release - V146",
+  "name": "NEXORA V147 - Sports Update",
+  "body": "## What's New: Sports\n- New Sports tab: NBA, NFL and NHL games day by day, plus Soccer, MLB · Baseball and UFC · Boxing from your own channels.\n- Open a game and see which of your channels carry it. Choose your teams and find them in For You.\n- New banners for sports and channels in Live TV.\n- Hide the tab or any sport you do not follow.\n\n## New Settings\n- Options are now grouped in eight areas, with their current state in view.\n- New Time Zone option: guide, sports and reminders in the time of your country.\n\n## Phones\n- Live TV by touch: tap for information, swipe for your last 10 channels, the channels of the group or the next channel.\n- Movies and Series: Categories button and an icon to open one group at a time.\n\n## Your Data\n- Profiles, playlists, Continue Watching, My List and settings are kept.\n\n## Novedades\n- Nueva pestaña Sports: juegos de NBA, NFL y NHL por día, y Soccer, MLB · Baseball y UFC · Boxing desde tus propios canales.\n- Abre un juego y mira cuáles de tus canales lo llevan. Escoge tus equipos y encuéntralos en For You.\n- Settings nuevo, organizado por áreas, con zona horaria para cada país.\n- En el teléfono: un toque muestra la información y deslizar abre los últimos 10, los canales del grupo o cambia de canal.\n- Tus perfiles, listas, Continue Watching y My List se conservan.\n\nTeam badges are read from TheSportsDB.com. The marks belong to their teams and leagues. NEXORA is not affiliated with them.\nNEXORA uses FFmpeg libraries under the LGPL 2.1 or later. Their source is attached to this release. NEXORA is not certified or endorsed by Dolby Laboratories.\n\nOfficial Stable Release - V147",
   "assets": [
     {
-      "name": "NEXORA_V146_OFFICIAL.apk",
-      "size": 19365253,
-      "digest": "sha256:317f2777e379f85f53557ce53b67281bf86e01531f578366e0ecd7a3d4fccb4a",
-      "browser_download_url": "https://github.com/w1river/NEXORA-TV-Releases/releases/download/v146/NEXORA_V146_OFFICIAL.apk",
+      "name": "NEXORA_V147_OFFICIAL.apk",
+      "size": 19648382,
+      "digest": "sha256:9380dbf7235a92c84959632fbb6558aa6c453947a189d974c040531da02b25f3",
+      "browser_download_url": "https://github.com/w1river/NEXORA-TV-Releases/releases/download/v147/NEXORA_V147_OFFICIAL.apk",
       "state": "uploaded"
     }
   ]

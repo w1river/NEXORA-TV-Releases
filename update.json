@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "tag_name": "v147",
+  "tag_name": "v148",
   "draft": false,
   "prerelease": false,
-  "name": "NEXORA V147 - Sports Update",
-  "body": "## What's New: Sports\n- New Sports tab: NBA, NFL and NHL games day by day, plus Soccer, MLB · Baseball and UFC · Boxing from your own channels.\n- Open a game and see which of your channels carry it. Choose your teams and find them in For You.\n- New banners for sports and channels in Live TV.\n- Hide the tab or any sport you do not follow.\n\n## New Settings\n- Options are now grouped in eight areas, with their current state in view.\n- New Time Zone option: guide, sports and reminders in the time of your country.\n\n## Phones\n- Live TV by touch: tap for information, swipe for your last 10 channels, the channels of the group or the next channel.\n- Movies and Series: Categories button and an icon to open one group at a time.\n\n## Your Data\n- Profiles, playlists, Continue Watching, My List and settings are kept.\n\n## Novedades\n- Nueva pestaña Sports: juegos de NBA, NFL y NHL por día, y Soccer, MLB · Baseball y UFC · Boxing desde tus propios canales.\n- Abre un juego y mira cuáles de tus canales lo llevan. Escoge tus equipos y encuéntralos en For You.\n- Settings nuevo, organizado por áreas, con zona horaria para cada país.\n- En el teléfono: un toque muestra la información y deslizar abre los últimos 10, los canales del grupo o cambia de canal.\n- Tus perfiles, listas, Continue Watching y My List se conservan.\n\nTeam badges are read from TheSportsDB.com. The marks belong to their teams and leagues. NEXORA is not affiliated with them.\nNEXORA uses FFmpeg libraries under the LGPL 2.1 or later. Their source is attached to this release. NEXORA is not certified or endorsed by Dolby Laboratories.\n\nOfficial Stable Release - V147",
+  "name": "NEXORA V148 - Mini Trailer Update",
+  "body": "## What's New: Mini Trailer\n- Open a movie or a series and see its logo, up to 3 short scenes and a soft return to the picture. The ending is never shown.\n- Choose Mini trailer or One scene in Settings, Appearance, Banners & Trailers.\n\n## Home Your Way\n- Choose which rows Home shows and their order, and your apps, in Settings, Appearance.\n- Sagas & Collections in order, with the one that comes next. My Teams Today with the games of your teams.\n\n## Movies, Series and Live TV\n- Movies and Series open faster after the first time.\n- Buttons for yours, new, sagas, genres, countries and quality.\n- 24-hour guide when your provider sends it. You can add the link of another guide to fill empty channels.\n- Closed Caption in the channels that bring it. Live scores for NBA, NFL and NHL, which you can hide.\n\n## Privacy and Storage\n- Hide adult folders with your PIN, pause or erase Watch History, and see and clean the space NEXORA uses.\n- New Tips page with the controls and the news.\n\n## Your Data\n- Profiles, playlists, Continue Watching, My List and settings are kept. Movies and Series may take longer the first time.\n\n## Novedades\n- Mini tráiler: abre una película o serie y mira su logo y hasta 3 escenas cortas, sin el final.\n- Inicio a tu gusto: escoge las filas, su orden y tus apps en Ajustes, Apariencia.\n- Películas y series abren más rápido después de la primera vez, con botones nuevos para encontrar lo tuyo.\n- Guía de 24 horas si tu proveedor la envía, y opción de añadir otra guía para los canales vacíos.\n- Sagas en orden, tus equipos en Inicio, marcadores en vivo y subtítulos en los canales que los traen.\n- Oculta las carpetas de adultos con tu PIN, pausa el historial y limpia espacio.\n- Tus perfiles, listas, Continue Watching y My List se conservan. La primera vez, películas y series pueden tardar.\n\nTeam badges are read from TheSportsDB.com. The marks belong to their teams and leagues. NEXORA is not affiliated with them.\nNEXORA uses FFmpeg libraries under the LGPL 2.1 or later. Their source is attached to this release. NEXORA is not certified or endorsed by Dolby Laboratories.\n\nOfficial Stable Release - V148",
   "assets": [
     {
-      "name": "NEXORA_V147_OFFICIAL.apk",
-      "size": 19648382,
-      "digest": "sha256:9380dbf7235a92c84959632fbb6558aa6c453947a189d974c040531da02b25f3",
-      "browser_download_url": "https://github.com/w1river/NEXORA-TV-Releases/releases/download/v147/NEXORA_V147_OFFICIAL.apk",
+      "name": "NEXORA_V148_OFFICIAL.apk",
+      "size": 20743585,
+      "digest": "sha256:daaac970ba6a844d110c07a74637a089b233f6c0c863ed5200b8b1800278ca96",
+      "browser_download_url": "https://github.com/w1river/NEXORA-TV-Releases/releases/download/v148/NEXORA_V148_OFFICIAL.apk",
       "state": "uploaded"
     }
   ]
